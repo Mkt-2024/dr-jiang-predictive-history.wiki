@@ -1,11 +1,11 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>📺 Lecture Overview</h1>
-<p>Complete index of all 114+ lectures across all five Predictive History series.</p>
-<hr>
-<h2>🔐 Secret History (SH#1–28) — COMPLETE</h2>
-<p>The foundational series. Covers power mechanics, secret societies, consciousness, capital, and the Pax Judaica capstone theory.</p>
-
+<!--StartFragment--><h1 class="text-text-100 mt-3 -mb-1 text-[1.375rem] font-bold">📺 Lecture Overview</h1>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Complete index of all 114+ lectures across all five Predictive History series.</p>
+<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
+<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">🔐 Secret History (SH#1–28) — COMPLETE</h2>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">The foundational series. Covers power mechanics, secret societies, consciousness, capital, and the Pax Judaica capstone theory.</p>
+<div class="overflow-x-auto w-full px-2 mb-6">
 Episode | Title | Key Pillars
 -- | -- | --
 SH#1 | The Alchemy of Power | P1, P2
@@ -44,12 +44,12 @@ SH#26 | Sabbatean Frankism — Faith of Evil | P66
 SH#27 | British-Sabbatean Alliance | P67
 SH#28 END | Pax Judaica — The Final Theory ★ CAPSTONE | P68
 
-
-<hr>
-<h2>🎮 Game Theory (GT#1–12) — ONGOING</h2>
-<p>Application of game-theoretic thinking (heuristic) to historical and geopolitical scenarios.</p>
-<p><em>Full episode breakdown to be added as new transcripts are ingested.</em></p>
-<hr>
-<p>[[Home]] | [[Analytical-Pillars]] | [[Three-Tools]] | [[Glossary]]</p></body></html><!--EndFragment-->
+</div>
+<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
+<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">🎮 Game Theory (GT#1–12) — ONGOING</h2>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Application of game-theoretic thinking (heuristic) to historical and geopolitical scenarios.</p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><em>Full episode breakdown to be added as new transcripts are ingested.</em></p>
+<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">[[Home]] | [[Analytical-Pillars]] | [[Three-Tools]] | [[Glossary]]</p><!--EndFragment-->
 </body>
 </html>

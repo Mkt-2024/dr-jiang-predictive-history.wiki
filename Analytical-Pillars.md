@@ -1,0 +1,1 @@
+[Analytical-Pillars.md.pdf](https://github.com/user-attachments/files/26010961/Analytical-Pillars.md.pdf)
